@@ -1,0 +1,7 @@
+# requirements.txt
+fastapi
+uvicorn
+opencv-python
+numpy
+httpx
+python-multipart
